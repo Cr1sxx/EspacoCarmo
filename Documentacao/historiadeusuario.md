@@ -1,4 +1,3 @@
-
 ### 👥 Perfil: Cliente (CLI)
 
 | ID | História de Usuário |
@@ -25,3 +24,5 @@
 | **ADM-07** | Como Administradora, eu quero ter um botão de redirecionamento para o WhatsApp na ficha do cliente para iniciar um contato direto sem precisar digitar o número manual. |
 | **ADM-08** | Como Administradora, eu quero alterar o valor cobrado pelos serviços vigentes para reajustar os preços na plataforma conforme a necessidade do negócio. |
 | **ADM-09** | Como Administradora, eu quero gerenciar o catálogo (criar, atualizar e excluir tipos de serviços) para manter o portfólio da empresa sempre atualizado (CRUD). |
+| **ADM-10** | Como Administradora, eu quero receber notificações em tempo real (push ou WhatsApp) sempre que um novo agendamento for realizado para acompanhar a ocupação da agenda de forma instantânea. |
+
